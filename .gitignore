@@ -1,0 +1,16 @@
+# Secrets - never commit
+.env
+
+# n8n installation and local database (contains credentials and run history)
+n8n-app/
+.n8n/
+
+# Generated output
+output/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# n8n cache created next to the user folder
+.cache/
